@@ -1,5 +1,4 @@
 """
-randomized_quickselect.py
 Randomized Quickselect to find the k-th smallest element in expected O(n) time.
 """
 import random
